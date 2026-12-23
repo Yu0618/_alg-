@@ -1,0 +1,6 @@
+name = "lambdaCalc"
+version = "0.1.0"
+defaultTargets = ["LambdaCalc"]
+
+[[lean_lib]]
+name = "LambdaCalc"
